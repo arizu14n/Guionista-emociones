@@ -1,0 +1,229 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap');
+
+:root {
+    --primary-color: #1e90ff;
+    --secondary-color: #ff6347;
+    --background-color: #f0f8ff;
+    --text-color: #333;
+    --correct-color: #2ecc71;
+    --incorrect-color: #e74c3c;
+    --font-family: 'Nunito', sans-serif;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--background-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header {
+    width: 100%;
+    max-width: 800px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: var(--primary-color);
+    font-size: 2em;
+}
+
+#rewards-panel {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #ffc107;
+}
+
+nav {
+    margin-bottom: 20px;
+}
+
+nav button {
+    font-size: 1.2em;
+    padding: 10px 20px;
+    margin: 0 10px;
+    border: 2px solid var(--primary-color);
+    background-color: white;
+    color: var(--primary-color);
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+nav button.active {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+main {
+    width: 100%;
+    max-width: 800px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Módulos */
+#frases-module, #emociones-module {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.module-title {
+    margin-top: 0;
+    color: var(--secondary-color);
+}
+
+/* Editor de Frases */
+.drop-zone {
+    border: 2px dashed var(--primary-color);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px auto;
+    min-height: 60px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+.word-container {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+.word-block {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 15px 25px;
+    border-radius: 10px;
+    font-size: 1.2em;
+    cursor: grab;
+    user-select: none;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.verify-btn {
+    background-color: var(--correct-color);
+    color: white;
+    font-size: 1.3em;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: transform 0.2s;
+}
+
+.verify-btn:hover {
+    transform: scale(1.05);
+}
+
+.feedback {
+    margin-top: 15px;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+/* Director de Escenas */
+.scenario-image {
+    max-width: 100%;
+    height: auto;
+    max-height: 250px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+#scenario-text {
+    font-size: 1.3em;
+    margin-bottom: 30px;
+}
+
+#options-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.option-btn {
+    background-color: white;
+    border: 3px solid var(--primary-color);
+    border-radius: 15px;
+    padding: 15px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    width: 120px;
+    height: 120px;
+}
+
+.option-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(30, 144, 255, 0.3);
+}
+
+.option-btn img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Pantalla de Inicio */
+#start-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--background-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.start-content {
+    text-align: center;
+}
+
+.start-content h2 {
+    font-size: 3em;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.start-content p {
+    font-size: 1.5em;
+    color: var(--text-color);
+    margin-bottom: 40px;
+}
+
+#start-btn {
+    font-size: 2em;
+    padding: 20px 40px;
+    border: none;
+    background-color: var(--correct-color);
+    color: white;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#start-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 5px 20px rgba(46, 204, 113, 0.4);
+}

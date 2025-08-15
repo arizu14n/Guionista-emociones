@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guionista de las Emociones</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="start-screen">
+        <div class="start-content">
+            <h2>Guionista de las Emociones</h2>
+            <p>¡Ayuda a los hermanitos Blue a crear historias!</p>
+            <button id="start-btn">Comenzar</button>
+        </div>
+    </div>
+
+    <div id="app-wrapper" class="hidden">
+        <header>
+            <h1>Guionista de las Emociones</h1>
+            <div id="rewards-panel">
+                Estrellas: <span id="star-count">0</span> &#11088;
+            </div>
+        </header>
+
+        <nav>
+            <button id="frases-btn" class="active">Editor de Frases</button>
+            <button id="emociones-btn">Director de Escenas</button>
+        </nav>
+
+        <main id="app-container">
+            <!-- Módulo Editor de Frases -->
+            <div id="frases-module">
+                <h2 class="module-title">Crea la oración correcta</h2>
+                <div id="sentence-display" class="drop-zone"></div>
+                <div id="word-bank" class="word-container"></div>
+                <button id="verify-frase-btn" class="verify-btn">Verificar</button>
+                <p id="frase-feedback" class="feedback"></p>
+            </div>
+
+            <!-- Módulo Director de Escenas Emocionales -->
+            <div id="emociones-module" class="hidden">
+                <h2 class="module-title">¿Qué deberían hacer los hermanitos?</h2>
+                <div id="scenario-display">
+                    <img id="scenario-image" src="" alt="Escena emocional" class="scenario-image">
+                    <p id="scenario-text"></p>
+                </div>
+                <div id="options-container"></div>
+                <p id="emocion-feedback" class="feedback"></p>
+            </div>
+        </main>
+
+        <audio id="correct-sound" src="assets/sounds/correct.mp3"></audio>
+        <audio id="incorrect-sound" src="assets/sounds/incorrect.mp3"></audio>
+
+        <audio id="music-frases" src="assets/sounds/musica_frases.m4a" loop></audio>
+        <audio id="music-emociones" src="assets/sounds/musica_emociones.m4a" loop></audio>
+
+        <div id="guide-container">
+            <video id="guide-gif" autoplay loop muted playsinline></video>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.0/Sortable.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
